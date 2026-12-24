@@ -1,0 +1,11 @@
+# Secrets et configuration locale
+survivorminds.json
+.env
+.env.*
+*.pem
+*.key
+
+# Python
+__pycache__/
+*.pyc
+.venv/
